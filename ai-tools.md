@@ -67,6 +67,7 @@ Synthesia	https://www.synthesia.io	Create avatar-based AI videos
 Runway	https://runwayml.com	Full suite of creative AI tools
 
 Genmo	https://genmo.ai	AI video and animation generation
+- **LobbyClip** – [Website](https://www.lobbyclip.com/) – Two-photo hotel-lobby duo videos; free layout previews and paid MP4 generation.
 
 Plask	https://plask.ai	AI-powered motion capture tool
 
